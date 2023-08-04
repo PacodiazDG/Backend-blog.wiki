@@ -27,3 +27,10 @@ Grants the permission to publish post is useful for content publication control
 	Upload Files      = 'L' 
 
 Grant the power to upload multimedia content to the platform
+
+	Control Other Post= 'O'
+
+Modify other blogs
+
+
+
